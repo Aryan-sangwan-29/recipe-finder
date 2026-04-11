@@ -8,25 +8,37 @@
 </head>
 <body>
 
-    <!-- HEADER -->
-    <header>
-        <h1>🍔 Recipe Finder</h1>
-    </header>
+<header>
+    <h1>Recipe Finder</h1>
+    <p>Find vegetarian recipes easily</p>
+    <button id="darkBtn">Dark Mode</button>
+</header>
 
-    <!-- SEARCH SECTION -->
-    <div class="search-box">
-        <input type="text" id="searchInput" placeholder="Search recipe...">
-        <button id="searchBtn">Search</button>
-    </div>
+<div class="controls">
 
-    <!-- RECIPES -->
-    <div id="recipes"></div>
+    <input type="text" id="searchInput" placeholder="Search recipe...">
 
-    <!-- FOOTER -->
-    <footer>
-        <p> 2026 Recipe Finder App | Made by You </p>
-    </footer>
+    <select id="filter">
+        <option value="all">All</option>
+        <option value="Indian">Indian</option>
+    </select>
 
-    <script src="script.js"></script>
+    <select id="sort">
+        <option value="default">Sort</option>
+        <option value="az">A-Z</option>
+        <option value="za">Z-A</option>
+    </select>
+
+    <button id="searchBtn">Search</button>
+
+</div>
+
+<div id="recipes"></div>
+
+<footer>
+    <p>2026 Recipe Finder | Made by Aryan</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
