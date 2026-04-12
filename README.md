@@ -34,10 +34,10 @@ https://recipe-finder-theta-eight.vercel.app/
 
 * HTML
 * CSS
-* JavaScript (Vanilla JS)
+* JavaScript 
 * Fetch API
 
----
+
 
 ## API Used
 
@@ -51,7 +51,7 @@ Endpoints used:
 * https://www.themealdb.com/api/json/v1/1/filter.php?c=Vegetarian
 * https://www.themealdb.com/api/json/v1/1/lookup.php?i=
 
----
+
 
 ## How to Run the Project
 
@@ -59,7 +59,7 @@ Endpoints used:
 2. Open the project folder in VS Code
 3. Open index.html in your browser
 
----
+
 
 ## Project Structure
 
@@ -67,7 +67,7 @@ Endpoints used:
 * style.css – Styling of the UI
 * script.js – JavaScript logic and API handling
 
----
+
 
 ## Key Concepts Used
 
@@ -77,7 +77,7 @@ Endpoints used:
 * Event handling
 * Dynamic UI rendering
 
----
+
 
 ## Future Improvements
 
@@ -86,19 +86,19 @@ Endpoints used:
 * Improve UI design and animations
 * Add debounce for search optimization
 
----
+
 
 ## Author
 
 * Aryan Sangwan
 
----
+
 
 ## Submission
 
 Final Submission Date: 12th April
 
----
+
 
 ## Acknowledgment
 
